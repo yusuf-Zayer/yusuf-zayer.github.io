@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusuf Zayer | Electrical Engineer and Data Science Bootcamp Student</title>
+<meta name="description" content="Portfolio of Yusuf Zayer, a Bahraini electrical engineer building smart systems, from circuits and IoT devices to data and AI.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yusuf Zayer | Electrical Engineer and Data Science Bootcamp Student">
+<meta property="og:description" content="Portfolio of Yusuf Zayer, a Bahraini electrical engineer building smart systems, from circuits and IoT devices to data and AI.">
+<meta property="og:locale" content="en_GB">
+<meta name="theme-color" content="#14283C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #14283C;
+  --board: #213D59;
+  --gold: #DDB260;
+  --moss: #5E7F34;
+  --moss-deep: #46622A;
+  --sprout: #A8C66C;
+  --mist: #F9FAF8;
+  --soft: #50606F;
+  --line: #D5DBDE;
+  --wrap: 1160px;
+  --gutter: clamp(20px, 5vw, 56px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--mist);
+  color: var(--navy);
+  font-family: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.55;
+  font-variant-numeric: lining-nums;
+}
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(2.2rem, 4vw, 2.9rem); font-weight: 700; letter-spacing: -0.005em; }
+h3 { font-size: 1.5rem; font-weight: 700; }
+.wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-radius: 4px; }
+.dark :focus-visible { outline-color: var(--gold); }
+
+.skip { position: absolute; left: 16px; top: -80px; z-index: 5; background: var(--gold); color: var(--navy); padding: 10px 18px; font-weight: 700; }
+.skip:focus { top: 12px; }
+
+/* Header and navigation */
+.dark { background: var(--navy); color: var(--mist); }
+.bar { display: flex; align-items: center; justify-content: space-between; min-height: 76px; position: relative; }
+.home { word-spacing: .12em; color: inherit; font-weight: 700; text-decoration: none; padding-block: 10px; }
+.menu-btn { display: none; }
+.nav ul { display: flex; gap: 32px; }
+.nav a { display: block; padding-block: 10px; color: inherit; text-decoration: underline transparent 2px; text-underline-offset: 7px; transition: text-decoration-color .15s; }
+.nav a:hover { text-decoration-color: var(--gold); }
+
+/* Hero */
+.hero { padding-block: 72px 40px; }
+.intro { position: relative; max-width: 860px; }
+.hero h1 { font-size: clamp(3.4rem, 7vw, 5.75rem); font-weight: 700; line-height: 1; letter-spacing: -0.01em; word-spacing: .12em; }
+.role { margin-top: 18px; font-size: clamp(1.4rem, 2.1vw, 1.7rem); line-height: 1.4; font-weight: 500; color: var(--gold); }
+.welcome { margin-top: 20px; max-width: 33em; font-size: 1.375rem; }
+.button { display: inline-block; margin-top: 36px; padding: 14px 26px; border-radius: 4px; background: var(--gold); color: var(--navy); font-weight: 700; text-decoration: none; transition: background-color .15s; }
+.button:hover { background: #E9C57F; }
+
+/* A circuit line that grows into a sprout */
+.sprig { --h: 330px; display: flex; align-items: flex-end; margin-top: calc(88px - var(--h)); pointer-events: none; }
+.sprig span { flex: 1; height: 4px; margin-bottom: calc(var(--h) * 10 / 330 - 2px); background: var(--gold); position: relative; }
+.sprig span::before { content: ""; position: absolute; left: 0; top: -7px; width: 18px; height: 18px; border: 4px solid var(--gold); border-radius: 50%; background: var(--navy); }
+.sprig svg { display: block; flex: none; height: var(--h); width: auto; margin-left: -1px; }
+.sprig path { vector-effect: non-scaling-stroke; }
+
+/* Sections */
+.section { padding-block: clamp(64px, 9vw, 112px); }
+.section + .section { padding-top: 0; }
+
+/* Projects */
+.project { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px 64px; align-items: start; padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
+.project:first-of-type { margin-top: 40px; }
+.project:last-of-type { padding-bottom: 0; }
+.project h3 { font-size: clamp(1.7rem, 2.6vw, 2.1rem); letter-spacing: -0.005em; }
+.summary { margin-top: 14px; font-size: 1.3125rem; line-height: 1.5; }
+.tools { margin-top: 16px; color: var(--soft); }
+.tools b { color: var(--navy); font-weight: 700; }
+details { margin-top: 20px; }
+summary { display: inline-flex; align-items: center; gap: 10px; padding-block: 8px; font-weight: 700; color: var(--moss-deep); cursor: pointer; list-style: none; text-decoration: underline 2px; text-underline-offset: 6px; text-decoration-color: var(--sprout); }
+summary::-webkit-details-marker { display: none; }
+summary:hover { text-decoration-color: var(--moss-deep); }
+summary::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 0 2.5px 2.5px 0; transform: translateY(-2px) rotate(45deg); }
+details[open] summary::after { transform: translateY(3px) rotate(-135deg); }
+.less, details[open] .more { display: none; }
+details[open] .less { display: inline; }
+.full { margin-top: 12px; padding-left: 20px; border-left: 3px solid var(--sprout); }
+.full p + p { margin-top: 1em; }
+
+/* Project pictures */
+.fig { margin: 0; }
+.study { border-top: 3px solid var(--moss); border-bottom: 1px solid var(--line); }
+.study div { padding-block: 16px; }
+.study div + div { border-top: 1px solid var(--line); }
+.study dt { color: var(--soft); font-size: 1.125rem; }
+.study dd { font-weight: 700; font-size: 1.3rem; line-height: 1.35; }
+.study .lead { font-size: clamp(1.5rem, 2.5vw, 1.85rem); }
+
+.app { border: 1px solid var(--navy); border-radius: 4px; overflow: hidden; background: #fff; }
+.app p { padding: 12px 20px; background: var(--navy); color: var(--mist); font-weight: 700; }
+.app ul { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); }
+.app li { padding: 16px 20px; background: #fff; font-weight: 500; }
+
+.photos img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 7; object-fit: cover; border-radius: 4px; }
+.photos img.car { aspect-ratio: 3 / 2; object-position: bottom; }
+.photos.pair { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; }
+.photos.pair img { aspect-ratio: 5 / 6; }
+.stack { display: grid; gap: 28px; }
+.stack .photos img { aspect-ratio: 3 / 2; }
+.stack .photos img.whole { aspect-ratio: 1125 / 745; }
+.project.row .summary { max-width: 44em; }
+.stack .photos.pair img { aspect-ratio: 3 / 4; }
+.stack .photos.square img { aspect-ratio: 1; }
+.stack .photos img.lot { aspect-ratio: 5 / 3; }
+#smart-parking .stack { gap: 12px; }
+.stack .photos img.cad { aspect-ratio: 4 / 3; }
+.shelf { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 12px; margin-top: 40px; }
+.photos img.wide { aspect-ratio: 2 / 1; }
+.photos img.close { aspect-ratio: 1; }
+.leather { display: grid; grid-template-columns: minmax(0, 1.3333fr) minmax(0, .69fr) minmax(0, 1.3333fr); gap: 0 12px; margin-top: 40px; }
+.leather img { aspect-ratio: 4 / 3; }
+.leather img.tall { aspect-ratio: .69; }
+.leather figcaption { grid-column: 1 / -1; }
+.photos figcaption { margin-top: 10px; font-size: 1.125rem; line-height: 1.4; color: var(--soft); }
+.photos img[hidden], .photos[hidden] { display: none; }
+
+/* About */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px 64px; }
+.prose { max-width: 40em; }
+.prose p + p { margin-top: 1.1em; }
+.skills { margin-top: 48px; }
+.skills > h3 { font-size: 1.75rem; }
+.skills dl { margin-top: 20px; }
+.skills dl div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 28px; padding-block: 16px; border-top: 1px solid var(--line); }
+.skills dt { font-weight: 700; }
+
+/* Experience, education, leadership */
+.entry { padding-block: 28px; border-top: 1px solid var(--line); }
+.entry:first-child { padding-top: 6px; border-top: 0; }
+.entry:last-child { padding-bottom: 0; }
+.where { margin-top: 6px; color: var(--soft); }
+.entry .points { margin-top: 14px; }
+.points li { position: relative; padding-left: 24px; }
+.points li + li { margin-top: 6px; }
+.points li::before { content: ""; position: absolute; left: 0; top: .52em; width: 10px; height: 10px; border: 3px solid var(--moss); border-radius: 50%; }
+
+.foot { padding-block: clamp(56px, 7vw, 88px) 32px; }
+.contact dl div + div { margin-top: 24px; }
+.contact dt { color: var(--gold); }
+.contact dd { font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.foot .end { margin-top: 64px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+.foot a { color: inherit; text-underline-offset: 5px; }
+.foot a:hover { color: var(--gold); }
+
+@media (min-width: 861px) {
+  .project.row { grid-template-columns: minmax(0, 1fr); }
+  .row .stack { grid-template-columns: calc((100% - 24px) * .52941 + 12px) minmax(0, 1fr); gap: 12px; align-items: start; }
+}
+@media (max-width: 860px) {
+  .hero { padding-block: 40px 32px; }
+  .sprig { --h: 210px; margin-top: -56px; }
+  .hero h1 { font-size: clamp(3.4rem, 13vw, 5.75rem); }
+  .project, .split { grid-template-columns: minmax(0, 1fr); }
+  .split { gap: 20px; }
+  .project { padding-block: 44px; }
+}
+@media (max-width: 860px) { .nav ul { gap: 22px; } }
+@media (max-width: 740px) {
+  .js .menu-btn { display: block; padding: 10px 16px; border: 2px solid var(--mist); border-radius: 6px; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+  .js .nav { display: none; position: absolute; z-index: 4; top: 100%; left: 0; right: 0; background: var(--board); border-radius: 8px; padding: 10px 22px; }
+  .js .nav.open { display: block; }
+  .js .nav ul { display: block; }
+  .nav ul { flex-wrap: wrap; gap: 0 22px; }
+  .nav li + li { border-top: 1px solid #46627E; }
+  html:not(.js) .bar { flex-wrap: wrap; }
+  html:not(.js) .nav li { border: 0; }
+  .skills dl div { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .leather { grid-template-columns: minmax(0, 1.09fr) minmax(0, 1fr); gap: 12px; margin-top: 28px; }
+  .leather img { height: 100%; aspect-ratio: auto; min-height: 0; }
+  .leather img.tall { grid-row: 1 / 3; grid-column: 1; height: auto; aspect-ratio: .69; }
+  .leather figcaption { margin-top: 0; }
+}
+@media (max-width: 600px) { .shelf { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 28px; } }
+@media (max-width: 359px) { .app ul { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="dark" id="top">
+  <header class="wrap bar">
+    <a class="home" href="#top">Yusuf Zayer</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="wrap hero" aria-label="Welcome">
+    <div class="intro">
+      <h1>Yusuf Zayer</h1>
+      <p class="role">Electrical Engineer and Data Science Bootcamp Student</p>
+      <p class="welcome">Welcome! I'm an electrical engineer who loves building smart systems, from circuits and IoT devices to data and AI. Have a look around at what I've been working on.</p>
+      <a class="button" href="#projects">See my projects</a>
+    </div>
+    <div class="sprig" aria-hidden="true">
+      <span></span>
+      <svg viewBox="0 0 220 330" fill="none">
+        <path d="M0 320 H64 L110 274 V190" stroke="#DDB260" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M110 214 V84" stroke="#A8C66C" stroke-width="4" stroke-linecap="round"/>
+        <path d="M110 206 C110 168 136 146 184 144 C184 184 156 208 110 206 Z" fill="#5E7F34"/>
+        <path d="M110 164 C110 126 84 104 36 102 C36 142 64 166 110 164 Z" fill="#7C9F47"/>
+        <path d="M110 96 C92 70 96 38 122 14 C140 44 136 76 110 96 Z" fill="#A8C66C"/>
+      </svg>
+    </div>
+  </section>
+</div>
+
+<main id="main">
+  <section class="section wrap" id="projects" aria-labelledby="h-projects">
+    <h2 id="h-projects">Projects</h2>
+
+    <article class="project" id="smart-load">
+      <div>
+        <h3>AI-Assisted Load Monitoring and Control System</h3>
+        <p class="summary">My final year project: a smart platform that gives households a clear picture of their electricity consumption, projects their costs, and flags where energy is being wasted, backed by AI-driven suggestions. I led the electronics and hardware side of the build.</p>
+        <p class="tools"><b>Tools:</b> IoT, embedded systems, predictive analytics, Arduino Mega, ESP32, Proteus, Python, Streamlit</p>
+        <details>
+          <summary><span class="more">Read more</span><span class="less">Show less</span><span class="sr"> about the smart load monitoring project</span></summary>
+          <div class="full">
+            <p>Final year project for my BEng Technology in Electrical Engineering at Bahrain Polytechnic, built in a team of three. The system combines IoT, embedded systems and predictive analytics. It estimates electricity costs using Bahrain's EWA tariff, and loads can be controlled manually or automatically.</p>
+            <p>Leading the electronics and hardware meant developing a multi-zone setup capable of tracking 11 separate loads throughout a home, with an Arduino Mega handling the sensing and switching and an ESP32 pushing live measurements to the dashboard.</p>
+            <p>Carrying the design from early simulation all the way to a functioning prototype was genuinely challenging and easily one of the most valuable learning experiences of my degree.</p>
+          </div>
+        </details>
+      </div>
+      <div class="stack">
+        <figure class="fig photos">
+          <img src="images/smart-load-model-home.jpg" width="1125" height="766" alt="A model home with furnished rooms beside a monitor showing the energy dashboard, with on and off controls for the kitchen, bedroom and living room.">
+          <figcaption>The model home and its dashboard</figcaption>
+        </figure>
+        <figure class="fig photos">
+          <img class="whole" src="images/smart-load-electronics.jpg" width="1125" height="745" loading="lazy" alt="The prototype's electronics from above, with labels pointing to the RTC module, ESP32, relays, Arduino Mega and power sensors.">
+          <figcaption>The electronics behind it</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="project" id="linkedin-views">
+      <div>
+        <h3>How Can Small Businesses Increase Views on Their LinkedIn Job Postings?</h3>
+        <p class="summary">A data science analysis of the Kaggle LinkedIn Job Postings dataset, finding what drives views on small businesses' job posts.</p>
+        <p class="tools"><b>Tools:</b> Python, pandas, OLS regression, LightGBM, SHAP, Jupyter</p>
+        <details>
+          <summary><span class="more">Read more</span><span class="less">Show less</span><span class="sr"> about the LinkedIn job postings project</span></summary>
+          <p class="full">Using the Kaggle LinkedIn Job Postings dataset (postings.csv plus the companies, jobs and mappings tables), I studied how small businesses (under 200 employees) can increase views on their job postings. The outcome was log(1 + views per day live). Methods: OLS regression with HC3 standard errors, then LightGBM with SHAP. A surprise result: small companies got more views per posting than large ones, likely because large firms split views across many near-identical postings, plus differences in job mix, remote share and industry.</p>
+        </details>
+      </div>
+      <figure class="fig" aria-label="The study at a glance">
+        <dl class="study">
+          <div><dt>Surprise result</dt><dd class="lead">Small companies got more views per posting than large ones</dd></div>
+          <div><dt>Outcome</dt><dd>log(1 + views per day live)</dd></div>
+          <div><dt>Methods</dt><dd>OLS regression with HC3 standard errors, then LightGBM with SHAP</dd></div>
+        </dl>
+      </figure>
+    </article>
+
+    <article class="project" id="fruit-store">
+      <div>
+        <h3>Fruit Store Inventory App</h3>
+        <p class="summary">A Streamlit web app for managing a fruit store's inventory.</p>
+        <p class="tools"><b>Tools:</b> Python, Streamlit, pandas</p>
+        <details>
+          <summary><span class="more">Read more</span><span class="less">Show less</span><span class="sr"> about the fruit store app</span></summary>
+          <p class="full">A Fruit Store Inventory app built in Python and Streamlit. Data is loaded from an uploaded CSV, kept in session state, and can be saved with a download button. Pages: Home, Add Product, Update Stock, Search/Filter, Inventory View, and Discount.</p>
+        </details>
+      </div>
+      <figure class="fig app">
+        <p>Pages in the app</p>
+        <ul>
+          <li>Home</li>
+          <li>Add Product</li>
+          <li>Update Stock</li>
+          <li>Search/Filter</li>
+          <li>Inventory View</li>
+          <li>Discount</li>
+        </ul>
+      </figure>
+    </article>
+
+    <article class="project" id="smart-parking">
+      <div>
+        <h3>Automated Parking System</h3>
+        <p class="summary">A working model of a car park that runs itself. A PLC opens and closes the gates, counts the cars, shows drivers how full it is, and responds to smoke and emergencies. I was in charge of the physical build, including the circuitry.</p>
+        <p class="tools"><b>Tools:</b> PLC, RSLogix 5000, ladder logic, IR and fiber optic sensors, limit switches, DC motors</p>
+        <details>
+          <summary><span class="more">Read more</span><span class="less">Show less</span><span class="sr"> about the automated parking system</span></summary>
+          <div class="full">
+            <p>Built in a team of three for our PLC Programming and Applications course, with a program of 30 ladder logic rungs.</p>
+            <p>The entrance gate only opens if the lot isn't full and there is no emergency. A status light shows green for fewer than 8 cars, yellow for 8 to 14, and red for 15 or more, and the car park lights come on in stages as it fills up.</p>
+            <p>When smoke is detected, the system waits 4.5 seconds to avoid false alarms, then sounds the alarm and blinks the emergency lights. The sprinklers need both smoke and the emergency button, to prevent accidental water damage. In the model, a button stands in for the smoke detector and a light for the sprinklers.</p>
+            <p>We made it from recycled boxes, toys and old components, and designed a control box like the ones used in industry.</p>
+          </div>
+        </details>
+      </div>
+      <div class="stack">
+        <figure class="fig photos">
+          <img class="lot" src="images/parking-model.jpg" width="1300" height="780" loading="lazy" alt="The model car park from above, with marked parking bays, entrance and exit gates, sensors and a blue control box.">
+        </figure>
+        <figure class="fig photos pair square">
+          <img src="images/parking-status-lights.jpg" width="972" height="1300" loading="lazy" alt="The red, yellow and green status lights beside the motorised entrance gate and its sensors.">
+          <img src="images/parking-control-panel.jpg" width="973" height="1300" loading="lazy" alt="The control box, with emergency, reset and smoke detector buttons.">
+        </figure>
+      </div>
+    </article>
+
+    <article class="project" id="rc-car">
+      <div>
+        <h3>RC Car</h3>
+        <p class="summary">I built an RC car with an Arduino as the brains, controlled by an old Apple remote.</p>
+        <p class="tools"><b>Tools:</b> Arduino</p>
+      </div>
+      <figure class="fig photos">
+        <img class="car" src="images/rc-car.jpg" width="801" height="697" loading="lazy" alt="A four-wheeled RC car with an Arduino wired on a breadboard, next to a white Apple remote.">
+      </figure>
+    </article>
+
+    <article class="project" id="handheld-computer">
+      <div>
+        <h3>Handheld Computer</h3>
+        <p class="summary">I built a handheld computer with a Raspberry Pi as the brains. It has a touchscreen, a keyboard and a rechargeable battery that charges through USB-C.</p>
+        <p class="tools"><b>Tools:</b> Raspberry Pi</p>
+      </div>
+      <figure class="fig photos pair">
+        <img src="images/handheld-computer-front.jpg" width="647" height="760" loading="lazy" alt="Front of the handheld computer: a small touchscreen above a keyboard with blue backlighting.">
+        <img src="images/handheld-computer-inside.jpg" width="772" height="758" loading="lazy" alt="Back of the handheld computer, showing the Raspberry Pi, battery and wiring.">
+      </figure>
+    </article>
+
+    <article class="project row" id="speaker">
+      <div>
+        <h3>Speaker</h3>
+        <p class="summary">I built a speaker from scratch. I designed and hand-soldered the amplifier circuit, and designed the 3D enclosure, which was printed at a 3D printing lab. It runs on a battery and plugs in with an audio cable.</p>
+        <p class="tools"><b>Tools:</b> Circuit design, soldering, Tinkercad</p>
+      </div>
+      <div class="stack">
+        <figure class="fig photos pair">
+          <img src="images/speaker-front.jpg" width="900" height="1200" loading="lazy" alt="The finished speaker: a white enclosure with a round black driver and an audio cable.">
+          <img src="images/speaker-inside.jpg" width="900" height="1200" loading="lazy" alt="Inside the speaker: the hand-soldered amplifier circuit, power modules, wiring and a blue battery.">
+        </figure>
+        <figure class="fig photos">
+          <img class="cad" src="images/speaker-enclosure.jpg" width="1200" height="900" loading="lazy" alt="The 3D design of the enclosure: an open box and a lid with a round hole for the driver.">
+          <figcaption>The 3D design of the enclosure</figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="section wrap split" id="about" aria-labelledby="h-about">
+    <h2 id="h-about">About me</h2>
+    <div>
+      <div class="prose">
+        <p>I'm a Bahraini Electrical Engineering graduate from Bahrain Polytechnic (BEng Technology, June 2026, CGPA 3.45/4.00). During my degree I interned in Plant Engineering at Bapco Refining and was Financial Treasurer of the IEEE Bahrain Polytechnic Student Branch for two years. I'm also CTO of the student startup Tech-Nik, a role I've held since 2023.</p>
+        <p>My final year project, an AI-assisted load monitoring and control system, got me interested in combining engineering with data. I'm now doing the General Assembly Data Science Full-Time Bootcamp (sponsored by Tamkeen, at BIBF), learning Python, SQL, EDA, machine learning, data engineering, deep learning and LLMs.</p>
+        <p>I'm working towards a career where engineering, data and AI meet.</p>
+      </div>
+      <div class="skills">
+        <h3>Skills and tools</h3>
+        <dl>
+          <div><dt>Data and AI</dt><dd>Python, SQL, pandas, NumPy, scikit-learn, matplotlib, Seaborn, Streamlit, Git/GitHub, Excel (formulas, PivotTables, charts)</dd></div>
+          <div><dt>Methods</dt><dd>Data cleaning and wrangling, exploratory data analysis (EDA), data storytelling, descriptive statistics, correlation analysis, machine learning (regression and classification, model training and evaluation)</dd></div>
+          <div><dt>Hardware</dt><dd>Arduino, ESP32, Raspberry Pi, C++, PCB design, circuit building, soldering, prototyping</dd></div>
+          <div><dt>Simulation and design</dt><dd>MATLAB, Multisim, Photoshop</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap split" id="experience" aria-labelledby="h-experience">
+    <h2 id="h-experience">Work experience</h2>
+    <div>
+      <article class="entry">
+        <h3>Plant Engineering Intern</h3>
+        <p class="where">Bapco Refining, Jul–Sep 2025</p>
+        <ul class="points">
+          <li>Compiled electrical load lists and performed load calculations in Excel for plant systems</li>
+          <li>Completed hands-on training in LV/MV cable sizing, AC/DC UPS systems, grounding, lightning protection and cable routing</li>
+          <li>Researched the electrical protection systems used across the company's plants and presented the findings</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h3>CTO</h3>
+        <p class="where">Tech-Nik (student startup), Oct 2023 – Present</p>
+        <ul class="points">
+          <li>Led development of "Charejny", a solar-powered wireless power bank, from concept to working prototype</li>
+          <li>Pitched to investors and demonstrated the product in the Injaz Bahrain University Company Program, reaching the finals</li>
+          <li>Accepted into NBB Entaliq seed funding</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap split" id="education" aria-labelledby="h-education">
+    <h2 id="h-education">Education and certifications</h2>
+    <div>
+      <article class="entry">
+        <h3>General Assembly Data Science Full-Time Bootcamp</h3>
+        <p class="where">Sponsored by Tamkeen, at BIBF, November 2026 – January 2027</p>
+        <ul class="points">
+          <li>Cleaned, explored and visualized real-world datasets using pandas, NumPy, matplotlib and Seaborn</li>
+          <li>Built and evaluated machine learning models, including regression and classification, using scikit-learn</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h3>BEng Technology in Electrical Engineering</h3>
+        <p class="where">Bahrain Polytechnic, June 2026, CGPA 3.45/4.00</p>
+      </article>
+      <article class="entry">
+        <h3>IELTS 8.0</h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap split" id="leadership" aria-labelledby="h-leadership">
+    <h2 id="h-leadership">Leadership, volunteering and languages</h2>
+    <div>
+      <article class="entry">
+        <h3>Financial Treasurer</h3>
+        <p class="where">IEEE Bahrain Polytechnic Student Branch, 2024 – 2026 (two years)</p>
+        <ul class="points">
+          <li>Managed the branch's finances</li>
+          <li>Helped run robotics workshops, a robotics race and competition, debate events and volunteering activities</li>
+          <li>Represented the branch at the IEEE TSYP congress in Tunisia</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h3>Board Member</h3>
+        <p class="where">Bahrain Polytechnic Culture &amp; Language Club, 2023 – 2024</p>
+        <ul class="points">
+          <li>Volunteered in and helped manage numerous events</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h3>Languages</h3>
+        <ul class="points">
+          <li>Arabic (native)</li>
+          <li>English (fluent, IELTS 8.0)</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="outside-work" aria-labelledby="h-outside">
+    <div class="split">
+      <h2 id="h-outside">Outside work</h2>
+      <p class="prose">Away from circuits and code, I build terrariums, grow moss and work with leather.</p>
+    </div>
+    <div class="shelf">
+      <figure class="fig photos">
+        <img class="wide" src="images/terrarium-shelf.jpg" width="1800" height="900" loading="lazy" alt="Five glass terrariums on a lit shelf, holding ferns, other small plants and bright green moss.">
+        <figcaption>A few of my terrariums</figcaption>
+      </figure>
+      <figure class="fig photos">
+        <img class="close" src="images/terrarium-closeup.jpg" width="1100" height="1100" loading="lazy" alt="Looking down into a glass terrarium with pink, white and green plants growing in dark soil.">
+        <figcaption>A closer look inside one</figcaption>
+      </figure>
+    </div>
+    <figure class="fig photos leather">
+      <img src="images/leather-pouch.jpg" width="950" height="712" loading="lazy" alt="A dark tan leather pouch with a rounded flap and a brass snap.">
+      <img class="tall" src="images/leather-tool-case.jpg" width="894" height="1296" loading="lazy" alt="An open leather case with white stitching, holding four leatherworking punches.">
+      <img src="images/leather-wallet.jpg" width="851" height="638" loading="lazy" alt="A small natural leather wallet with a flap that tucks under a strap.">
+      <figcaption>Some of my leather pieces, including a case for the tools I use</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="dark foot">
+  <section class="wrap split contact" id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:yusuf_zayer@outlook.com">yusuf_zayer@outlook.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/yusuf-zayer-abc">linkedin.com/in/yusuf-zayer-abc</a></dd></div>
+    </dl>
+  </section>
+  <div class="wrap end">
+    <p>Yusuf Zayer</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Phone menu
+  var btn = document.querySelector(".menu-btn");
+  var nav = document.getElementById("nav");
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "Close" : "Menu";
+  }
+  btn.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); btn.focus(); }
+  });
+
+  // If a photo can't load, hide it cleanly
+  document.querySelectorAll(".photos img").forEach(function (img) {
+    function hide() {
+      img.hidden = true;
+      var fig = img.closest(".photos");
+      if (!fig.querySelector("img:not([hidden])")) fig.hidden = true;
+    }
+    img.addEventListener("error", hide);
+    if (img.complete && img.getAttribute("src") && img.naturalWidth === 0 && img.loading !== "lazy") hide();
+  });
+
+  // A project link (#smart-load and so on) opens that project's details
+  function openProject(hash) {
+    if (!hash || hash.length < 2) return;
+    var el = document.getElementById(hash.slice(1));
+    var more = el && el.classList.contains("project") && el.querySelector("details");
+    if (more) more.open = true;
+  }
+  window.addEventListener("hashchange", function () { openProject(location.hash); });
+  openProject(location.hash);
+})();
+</script>
+</body>
+</html>
